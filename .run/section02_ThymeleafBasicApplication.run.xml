@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="section02_ThymeleafBasicApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="thymeleaf-basic.section02.main" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="hello.thymeleaf.ThymeleafBasicApplication" />
+    <option name="WORKING_DIRECTORY" value="file://$MODULE_WORKING_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
